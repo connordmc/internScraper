@@ -1,0 +1,53 @@
+{
+  "interval_minutes": 360,
+  "keywords_any": [
+    "quant",
+    "quantitative",
+    "trading",
+    "trader",
+    "researcher",
+    "research",
+    "QR",
+    "QT"
+  ],
+  "target_years": ["2027", "summer 2027"],
+  "notify": true,
+  "sms_number": "",
+  "qualifications": {
+    "phd": "no"
+  },
+  "sources": [
+    {
+      "name": "Summer2027 Internships list",
+      "type": "github_awesome",
+      "repo": "vanshb03/Summer2027-Internships",
+      "path": "README.md"
+    },
+    {
+      "name": "Quant repo search",
+      "type": "github_search",
+      "query": "quant intern 2027 in:readme",
+      "search_kind": "repositories"
+    },
+    {
+      "name": "Optiver (Greenhouse)",
+      "type": "website",
+      "url": "https://boards.greenhouse.io/optiver",
+      "engine": "auto"
+    },
+    {
+      "name": "NVIDIA (Workday example)",
+      "type": "website",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+      "engine": "auto",
+      "filter": "internship"
+    },
+    {
+      "name": "SpaceX (all internships, generic site)",
+      "type": "website",
+      "url": "https://www.spacex.com/careers/jobs/",
+      "engine": "html",
+      "filter": "internship"
+    }
+  ]
+}
