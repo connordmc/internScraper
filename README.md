@@ -1,7 +1,7 @@
-# Quant Internship Scraper Daemon (Summer 2027)
+# Internship Scraper Daemon (Summer 2027)
 
 A self-hosted daemon that watches GitHub repos/searches and job-listing
-websites for **new** Summer 2027 quant trading internships, remembers what it
+websites for **new** Summer 2027 internships, remembers what it
 has already seen, sends a macOS desktop notification on new finds, and
 regenerates a simple navigable HTML page of every open listing.
 
@@ -57,7 +57,7 @@ the **New only** toggle, and **Include closed** to navigate.
 
 ### Text (SMS/iMessage) notifications
 
-Set `"sms_number": "+15551234567"`. On each cycle with new listings the daemon
+Set `"sms_number": "1234567890"`. On each cycle with new listings the daemon
 sends that number a text through the macOS **Messages** app (via `osascript`),
 so no external service or API keys are needed — just the number.
 
@@ -112,7 +112,7 @@ A source can also override the lists locally with its own `keywords_any` /
 - **`github_repo`** — watches a repo's issues/releases.
   `{ "type":"github_repo", "repo":"owner/name", "watch":["issues","releases"] }`
 - **`github_search`** — runs a GitHub search.
-  `{ "type":"github_search", "query":"quant intern 2027 in:readme", "search_kind":"repositories" }`
+  `{ "type":"github_search", "query":"intern 2027 in:readme", "search_kind":"repositories" }`
 - **`website`** — a job board. Auto-detects Greenhouse/Lever/Ashby/Workday JSON
   APIs, else scrapes anchors.
   `{ "type":"website", "url":"https://boards.greenhouse.io/optiver", "engine":"auto" }`
